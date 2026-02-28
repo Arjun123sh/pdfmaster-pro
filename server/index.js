@@ -132,9 +132,7 @@ app.post('/images-to-pdf', upload.array('files', 50), async (req, res) => {
     }
 });
 
-/**
- * 4. PDF TO WORD (.docx)
- */
+
 app.post("/pdf-to-word", upload.single("file"), async (req, res) => {
   try {
     if (!req.file) {
